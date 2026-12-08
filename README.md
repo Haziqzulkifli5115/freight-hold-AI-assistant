@@ -54,7 +54,10 @@ That takes **about 35 minutes per question**, and the answer is often wrong. Mea
 
 ## Demo video
 
-VIDEO LINK HERE
+
+https://github.com/user-attachments/assets/06d715ae-98fd-422e-8aed-0b1697aaacd4
+
+
 
 ## Why you can trust it
 
