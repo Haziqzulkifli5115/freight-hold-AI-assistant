@@ -1,0 +1,26 @@
+# secrets
+.env
+*.key
+# derived data: contains personal data or is built from it -- never publish
+var/
+*.db
+*.db-wal
+*.db-shm
+# the scenario data must never be committed (it lives outside this folder anyway)
+exports/
+company_files/
+*.eml
+*.pdf
+*.xlsx
+*.tar
+!docs/**/*.png
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+
+# local Python environment and editor files
+.venv/
+venv/
+.vscode/
+.idea/
+*.log
